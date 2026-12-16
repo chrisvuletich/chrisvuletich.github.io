@@ -13,6 +13,10 @@ export const projectPreviews: Partial<
 		}
 	>
 > = {
+	airdraw: {
+		image: 'airdraw/camera.png',
+		alt: 'AirDraw camera background with a hand-drawn moustache'
+	},
 	sidequest: {
 		image: 'sidequest/discover.png',
 		alt: 'SideQuest activity discovery screen',

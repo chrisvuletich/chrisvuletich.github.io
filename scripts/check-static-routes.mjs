@@ -12,6 +12,7 @@ const routes = new Map([
 	['/books', 'Books moved to Bookshelf.'],
 	['/bookshelf', 'Bookshelf'],
 	['/sidequest', 'Not sure what to do today?'],
+	['/projects/airdraw', 'AirDraw'],
 	['/projects/sidequest', 'SideQuest'],
 	['/projects/password-manager', 'Password Manager'],
 	['/projects/notes-app', 'Notes App'],
@@ -29,7 +30,8 @@ const mime = {
 	'.webp': 'image/webp',
 	'.png': 'image/png',
 	'.jpg': 'image/jpeg',
-	'.gif': 'image/gif'
+	'.gif': 'image/gif',
+	'.mp4': 'video/mp4'
 };
 async function filesUnder(directory) {
 	const entries = await readdir(directory, { withFileTypes: true });

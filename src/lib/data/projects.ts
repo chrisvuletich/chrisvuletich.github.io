@@ -7,7 +7,14 @@ export type ProjectStatus =
 	| 'Active / In Development';
 
 export type Project = {
-	slug: 'rocky' | 'towtruck-alert' | 'onetask-cli' | 'notes-app' | 'password-manager' | 'sidequest';
+	slug:
+		| 'airdraw'
+		| 'rocky'
+		| 'towtruck-alert'
+		| 'onetask-cli'
+		| 'notes-app'
+		| 'password-manager'
+		| 'sidequest';
 	title: string;
 	status: ProjectStatus;
 	category: string;
@@ -23,6 +30,29 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+	{
+		slug: 'airdraw',
+		title: 'AirDraw',
+		status: 'V1 Complete',
+		category: 'Computer Vision',
+		description:
+			'A Python webcam application that turns hand movements into artwork, with pinch-to-draw and an optional index-only mode.',
+		overview:
+			'AirDraw turns your index fingertip into a brush. Draw on a black canvas, over the live camera, or against a foggy background, then save the result as a PNG.',
+		motivation:
+			'I wanted to make computer vision tangible: use my webcam to create an actual drawing, then turn the experiment into a focused desktop application.',
+		contribution:
+			'An independent Python project covering hand tracking, gesture controls, continuous strokes, background composition, PNG export, and regression testing.',
+		role: 'Designer and Python developer',
+		dateRange: 'September – December 2026',
+		milestones: [
+			'Connected fingertip positions into continuous strokes and reset drawing state when tracking disappears.',
+			'Added four colors, adjustable tool sizes, an eraser, and keyboard-controlled index drawing.',
+			'Separated artwork, background, and interface layers to save images without cursors or controls.'
+		],
+		technologies: ['Python', 'OpenCV', 'MediaPipe', 'NumPy'],
+		githubUrl: 'https://github.com/chrisvuletich/air-draw'
+	},
 	{
 		slug: 'sidequest',
 		title: 'SideQuest',

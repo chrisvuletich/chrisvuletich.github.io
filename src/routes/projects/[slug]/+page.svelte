@@ -1,6 +1,7 @@
 <!-- eslint-disable svelte/no-navigation-without-resolve -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import AirDrawProject from '$lib/components/AirDrawProject.svelte';
 	import OneTaskCaseStudy from '$lib/components/OneTaskCaseStudy.svelte';
 	import NotesAppProject from '$lib/components/NotesAppProject.svelte';
 	import PasswordManagerProject from '$lib/components/PasswordManagerProject.svelte';
@@ -24,7 +25,9 @@
 </svelte:head>
 
 <div class="project-reading">
-	{#if project.slug === 'rocky'}
+	{#if project.slug === 'airdraw'}
+		<AirDrawProject />
+	{:else if project.slug === 'rocky'}
 		<RockyProject />
 	{:else if project.slug === 'sidequest'}
 		<SideQuestProject />
