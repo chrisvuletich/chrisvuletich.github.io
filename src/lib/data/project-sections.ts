@@ -117,44 +117,6 @@ export const projectSections = {
 			title: 'Project details'
 		}
 	],
-	'notes-app': [
-		{
-			id: 'notes-overview',
-			title: 'Overview'
-		},
-		{
-			id: 'notes-why',
-			title: 'Why I built it'
-		},
-		{
-			id: 'notes-features',
-			title: 'Current features'
-		},
-		{
-			id: 'notes-editor',
-			title: 'Editor and data design'
-		},
-		{
-			id: 'notes-privacy',
-			title: 'Privacy and access'
-		},
-		{
-			id: 'notes-technical',
-			title: 'Technical foundation'
-		},
-		{
-			id: 'notes-learning',
-			title: 'What I learned'
-		},
-		{
-			id: 'notes-screenshots',
-			title: 'Screenshots'
-		},
-		{
-			id: 'notes-status',
-			title: 'Current status'
-		}
-	],
 	'towtruck-alert': [
 		{
 			id: 'overview-title',

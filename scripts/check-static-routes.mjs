@@ -15,7 +15,6 @@ const routes = new Map([
 	['/projects/airdraw', 'AirDraw'],
 	['/projects/sidequest', 'SideQuest'],
 	['/projects/password-manager', 'Password Manager'],
-	['/projects/notes-app', 'Notes App'],
 	['/projects/rocky', 'Rocky'],
 	['/projects/towtruck-alert', 'TowTruck Alert'],
 	['/projects/onetask-cli', 'OneTask CLI']

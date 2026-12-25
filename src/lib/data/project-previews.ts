@@ -27,12 +27,6 @@ export const projectPreviews: Partial<
 		image: 'password-manager/cli.png',
 		alt: 'Password Manager command-line interface'
 	},
-	'notes-app': {
-		image: 'notes/academic.png',
-		alt: 'Notes App academic workspace',
-		secondary: 'notes/Notes.png',
-		secondaryAlt: 'Notes App rich-text editor'
-	},
 	'towtruck-alert': {
 		image: 'towtruck-alert/demo.gif',
 		animatedWebp: 'towtruck-alert/demo.webp',
