@@ -183,7 +183,8 @@
 	color: var(--ink);
 	text-decoration: none;
 }
-.featured-project:nth-child(-n + 2) {
+.featured-project:nth-child(-n + 2),
+.featured-project[data-project='password-manager'] {
 	display: grid;
 	grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 0.85fr);
 	grid-column: 1 / -1;
@@ -272,7 +273,8 @@
 	flex-direction: column;
 	padding-top: 1.5rem;
 }
-.featured-project:nth-child(-n + 2) .featured-project__content {
+.featured-project:nth-child(-n + 2) .featured-project__content,
+.featured-project[data-project='password-manager'] .featured-project__content {
 	padding-top: 0;
 }
 .featured-project__meta {
@@ -402,6 +404,14 @@
 	}
 }
 @media (max-width: 950px) {
+	.featured-project[data-project='password-manager'] {
+		display: flex;
+		align-items: stretch;
+		gap: 0;
+	}
+	.featured-project[data-project='password-manager'] .featured-project__content {
+		padding-top: 1.5rem;
+	}
 	.site-guide {
 		grid-template-columns: 1fr;
 	}
