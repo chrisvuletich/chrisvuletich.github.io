@@ -51,17 +51,13 @@
 	left: 53%;
 	bottom: auto;
 }
-.project-preview[data-project='rocky'] .project-preview__primary,
-.project-preview[data-project='notes-app'] .project-preview__primary {
+.project-preview[data-project='rocky'] .project-preview__primary {
 	position: absolute;
 	top: 12%;
 	left: 6%;
 	width: 88%;
 	height: auto;
 	border: 1px solid #787c6a;
-}
-.project-preview[data-project='notes-app'] {
-	background: #3e3d34;
 }
 .project-preview[data-project='password-manager'],
 .project-preview[data-project='onetask-cli'] {
@@ -156,8 +152,7 @@
 	right: 4%;
 	bottom: -5%;
 }
-.case-opening .project-preview[data-project='rocky'] .project-preview__primary,
-.case-opening .project-preview[data-project='notes-app'] .project-preview__primary {
+.case-opening .project-preview[data-project='rocky'] .project-preview__primary {
 	width: 78%;
 	left: 5%;
 	top: 10%;

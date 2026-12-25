@@ -1,20 +1,8 @@
 export type ProjectStatus =
-	| 'In Progress'
-	| 'V1 Complete'
-	| 'Completed'
-	| 'v0.2 In Progress'
-	| 'Active Development'
-	| 'Active / In Development';
+	'In Progress' | 'V1 Complete' | 'Completed' | 'v0.2 In Progress' | 'Active / In Development';
 
 export type Project = {
-	slug:
-		| 'airdraw'
-		| 'rocky'
-		| 'towtruck-alert'
-		| 'onetask-cli'
-		| 'notes-app'
-		| 'password-manager'
-		| 'sidequest';
+	slug: 'airdraw' | 'rocky' | 'towtruck-alert' | 'onetask-cli' | 'password-manager' | 'sidequest';
 	title: string;
 	status: ProjectStatus;
 	category: string;
@@ -73,8 +61,7 @@ export const projects: Project[] = [
 			'Added favorites, completion history, guides, themes, and mobile navigation.',
 			'Protected the full Supabase catalog behind narrow server-side API routes.'
 		],
-		technologies: ['React', 'TypeScript', 'vinext', 'Vite', 'Nitro', 'Supabase', 'PostgreSQL'],
-		githubUrl: 'https://github.com/chrisvuletich/sidequest'
+		technologies: ['React', 'TypeScript', 'vinext', 'Vite', 'Nitro', 'Supabase', 'PostgreSQL']
 	},
 	{
 		slug: 'password-manager',
@@ -98,38 +85,6 @@ export const projects: Project[] = [
 		],
 		technologies: ['Python', 'Cryptography', 'Fernet', 'Scrypt', 'CLI', 'Unit Testing'],
 		githubUrl: 'https://github.com/chrisvuletich/password-manager'
-	},
-	{
-		slug: 'notes-app',
-		title: 'Notes App',
-		status: 'Active Development',
-		category: 'Private Academic Workspace',
-		description:
-			'A private note-taking and academic workspace I built to organize courses, assignments, notes, and notebooks in one place.',
-		overview:
-			'Notes App brings my academic schedule, course work, personal tasks, Stickies, continuous rich-text notes, and page-based notebooks into one private workspace.',
-		motivation:
-			'I wanted a note-taking system shaped around how I actually organize school instead of spreading course information, assignments, and notes across disconnected tools.',
-		contribution:
-			'An independent full-stack project covering product design, relational data, continuous rich-text editing, private file storage, authentication, access control, and end-to-end testing.',
-		role: 'Designer and developer',
-		dateRange: 'Started 2026 · active development',
-		milestones: [
-			'Built separate academic and personal workspaces around courses, schedules, tasks, notes, and Stickies.',
-			'Created a continuous JSONB rich-text editor with slash commands, editable tables, autosave, and Markdown import and export.',
-			'Added page-based notebooks with typed, image, and PDF pages backed by owner-scoped private storage.'
-		],
-		technologies: [
-			'SvelteKit',
-			'Svelte 5',
-			'TypeScript',
-			'Supabase Auth',
-			'PostgreSQL',
-			'Row Level Security',
-			'Supabase Storage',
-			'PDF.js',
-			'Playwright'
-		]
 	},
 	{
 		slug: 'rocky',
@@ -194,8 +149,7 @@ export const projects: Project[] = [
 			'Used JSON file persistence so task data remains available between sessions.',
 			'Added guards for invalid input and duplicate tasks to keep the workflow predictable.'
 		],
-		technologies: ['Python', 'CLI', 'JSON', 'File Persistence', 'Git'],
-		githubUrl: 'https://github.com/chrisvuletich/onetask-cli'
+		technologies: ['Python', 'CLI', 'JSON', 'File Persistence', 'Git']
 	}
 ];
 

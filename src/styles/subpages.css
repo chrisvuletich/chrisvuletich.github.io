@@ -92,29 +92,14 @@
 	font-size: clamp(2rem, 3.2vw, 3.2rem);
 	line-height: 1.1;
 }
-.project-reading
-	:is(
-		.case-prose p,
-		.sidequest-project__prose p,
-		.password-manager__prose p,
-		.notes-project__prose p
-	) {
+.project-reading :is(.case-prose p, .sidequest-project__prose p, .password-manager__prose p) {
 	font-size: 1.02rem;
 	line-height: 1.85;
 }
-.project-reading
-	:is(
-		.case-section,
-		.sidequest-project__section,
-		.password-manager__section,
-		.notes-project__section
-	) {
+.project-reading :is(.case-section, .sidequest-project__section, .password-manager__section) {
 	padding-block: clamp(3rem, 6vw, 5rem);
 }
-.project-reading .notes-project__sidebar {
-	padding: 1.5rem;
-}
-.project-reading :is(.gallery-pair img, .notes-project__screenshots img) {
+.project-reading .gallery-pair img {
 	border-radius: var(--radius);
 	box-shadow: 0 10px 25px #30281c0a;
 }

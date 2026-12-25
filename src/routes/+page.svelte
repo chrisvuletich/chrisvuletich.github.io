@@ -38,13 +38,13 @@
 </script>
 
 <svelte:head>
-	<title>Christopher Vuletich | Software Engineer</title>
+	<title>Christopher Vuletich | Software Developer</title>
 	<meta
 		name="description"
 		content="Christopher Vuletich is a computer science student building thoughtful software, experiments, and useful tools."
 	/>
 	<link rel="canonical" href={url} />
-	<meta property="og:title" content="Christopher Vuletich | Software Engineer" />
+	<meta property="og:title" content="Christopher Vuletich | Software Developer" />
 	<meta
 		property="og:description"
 		content="Software, experiments, and things I’ve enjoyed creating."
