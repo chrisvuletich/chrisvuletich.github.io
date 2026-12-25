@@ -73,8 +73,7 @@ export const projects: Project[] = [
 			'Added favorites, completion history, guides, themes, and mobile navigation.',
 			'Protected the full Supabase catalog behind narrow server-side API routes.'
 		],
-		technologies: ['React', 'TypeScript', 'vinext', 'Vite', 'Nitro', 'Supabase', 'PostgreSQL'],
-		githubUrl: 'https://github.com/chrisvuletich/sidequest'
+		technologies: ['React', 'TypeScript', 'vinext', 'Vite', 'Nitro', 'Supabase', 'PostgreSQL']
 	},
 	{
 		slug: 'password-manager',
@@ -194,8 +193,7 @@ export const projects: Project[] = [
 			'Used JSON file persistence so task data remains available between sessions.',
 			'Added guards for invalid input and duplicate tasks to keep the workflow predictable.'
 		],
-		technologies: ['Python', 'CLI', 'JSON', 'File Persistence', 'Git'],
-		githubUrl: 'https://github.com/chrisvuletich/onetask-cli'
+		technologies: ['Python', 'CLI', 'JSON', 'File Persistence', 'Git']
 	}
 ];
 

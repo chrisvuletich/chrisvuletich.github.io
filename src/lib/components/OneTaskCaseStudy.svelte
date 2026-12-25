@@ -5,8 +5,6 @@
 	import { projectSections } from '$lib/data/project-sections';
 	import { resolve } from '$app/paths';
 	import { onetaskCaseStudy as study } from '$lib/data/onetask-case-study';
-
-	const githubUrl = 'https://github.com/chrisvuletich/onetask-cli';
 </script>
 
 <main class="onetask-case-study page">
@@ -19,11 +17,6 @@
 				A command-driven Python task manager with persistent JSON storage, completion tracking, and
 				due-date support.
 			</p>
-			<div class="button-row">
-				<a class="button button--solid" href={githubUrl} target="_blank" rel="noreferrer"
-					>View on GitHub ↗</a
-				>
-			</div>
 		</div>
 		<dl class="case-facts">
 			<div>
@@ -196,13 +189,5 @@ Program Saving...... Closing!</code
 				documentation, and a Git history built from meaningful commits rather than one large upload.
 			</p>
 		</div>
-	</section>
-
-	<section class="onetask-cta">
-		<h2>Repository</h2>
-		<p>OneTask is an ongoing personal project, with v0.1 released and v0.2 development underway.</p>
-		<a class="button button--solid" href={githubUrl} target="_blank" rel="noreferrer"
-			>Open OneTask on GitHub ↗</a
-		>
 	</section>
 </main>

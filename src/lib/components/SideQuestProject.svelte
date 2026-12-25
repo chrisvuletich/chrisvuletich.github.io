@@ -5,7 +5,6 @@
 	import { projectSections } from '$lib/data/project-sections';
 	import { base, resolve } from '$app/paths';
 
-	const githubUrl = 'https://github.com/chrisvuletich/sidequest';
 	const features = [
 		[
 			'Context-aware suggestions',
@@ -83,11 +82,6 @@
 				know where to start. I built it to explore discovery and small real-world experiences
 				instead of creating another general-purpose tracking app.
 			</p>
-			<div class="button-row">
-				<a class="button button--solid" href={githubUrl} target="_blank" rel="noreferrer"
-					>GitHub ↗</a
-				>
-			</div>
 		</div>
 		<dl class="sidequest-project__facts">
 			<div>
